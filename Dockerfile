@@ -1,4 +1,4 @@
-FROM alpine:3.24.4
+FROM alpine:3.25.0
 
 RUN apk add --no-cache curl iputils && \
     adduser --gecos "" --no-create-home --shell /bin/false --disabled-password --uid 1000 ddns-updater
